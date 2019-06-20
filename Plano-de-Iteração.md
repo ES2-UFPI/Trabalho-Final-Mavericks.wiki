@@ -32,7 +32,19 @@ Todos os participantes do projeto iram desenvolver e o líder irá avaliar e rev
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|1ª Iteração|   Cadastro – locatários, exemplares |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
+|1ª Iteração|   Criar classe Locatario |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
+|1ª Iteração|   Criar classe Exemplar |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar classe Emprestimo|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar classe Configuracao |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar Locatario |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar exemplares |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar configurações |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para Empréstimo |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+
 
 
 
