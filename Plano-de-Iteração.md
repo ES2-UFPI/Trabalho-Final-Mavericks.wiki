@@ -24,9 +24,9 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |Papel       |Nome   | Github |
 |:-------------:|:-----------:|:---------:|
 |Desenvolvedor e Avaliador      |Gonçalo          |@goncaloneto13
-|Desenvolvedor  |Guilherme Ferreira|@guilhermePy
+|Desenvolvedor e Avaliador  |Guilherme Ferreira|@guilhermePy
 |Desenvolvedor e Avaliador  |João Marcos |@joaomarcus13
-|Desenvolvedor  |Lucas Rodrigues  |@marmitoTH
+|Desenvolvedor e Avaliador  |Lucas Rodrigues  |@marmitoTH
 
 ### História Planejada
 
