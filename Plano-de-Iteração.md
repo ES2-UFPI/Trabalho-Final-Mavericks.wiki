@@ -19,13 +19,13 @@
 
 ### Papéis
    
-Todos os participantes do projeto iram desenvolver e o líder irá avaliar e revisar os códigos feitos.
+Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar os códigos feitos.
 
 |Papel       |Nome   | Github |
 |:-------------:|:-----------:|:---------:|
 |Desenvolvedor e Avaliador      |Gonçalo          |@goncaloneto13
 |Desenvolvedor  |Guilherme Ferreira|@guilhermePy
-|Desenvolvedor  |João Marcos |@joaomarcus13
+|Desenvolvedor e Avaliador  |João Marcos |@joaomarcus13
 |Desenvolvedor  |Lucas Rodrigues  |@marmitoTH
 
 ### História Planejada
