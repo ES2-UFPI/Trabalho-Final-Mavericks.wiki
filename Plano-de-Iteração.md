@@ -15,7 +15,7 @@
 |Data de início      |20/06/2019 |
 |Data de término     |25/06/2019 |
 |Duração             |5 dias     |
-|Pontos planejados   |    --     |
+|Pontos planejados   |    48     |
 
 ### Papéis
    
@@ -32,18 +32,26 @@ Todos os participantes do projeto iram desenvolver e o líder irá avaliar e rev
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|1ª Iteração|   Criar classe Locatario |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |	
-|1ª Iteração|   Criar classe Exemplar |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar classe Emprestimo|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar classe Configuracao |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para cadastrar Locatario |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para cadastrar exemplares |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para cadastrar configurações |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para Empréstimo |  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para Devolucao|  | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar classe Locatario | 1 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|1ª Iteração|   Criar classe Exemplar | 1 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar classe Emprestimo| 1 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar classe Configuracao | 1 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar Locatario | 3 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar exemplares | 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para cadastrar configurações | 3 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para empréstimo | 5 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para devolucao| 5 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para calcular multa no caso de atraso| 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para relatórios de locatarios | 3 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para relatorios de exemplares | 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para relatorios de emprestimos| 3 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para relatorios de emprestimos em atraso| 2 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para pesquisar dados de locatarios| 3 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para pesquisar dados de exemplares| 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para alterar configuração| 5 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
+
+
+
 
 
 
