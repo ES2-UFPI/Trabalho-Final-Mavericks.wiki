@@ -1,8 +1,9 @@
 # Histórico de revisões deste documento
 
-|Data        |Versão |Descrição                        |   Auto |
+|Data        |Versão |Descrição                        |   Autor |
 |:----------:|:-----:|:-------------------------------:|:------:|
 |20/06/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
+|20/06/2019  |1.0.1  |Adicionados mais atividades      | Gonçalo|
 
 
 ## 1ª Iteração
@@ -15,7 +16,7 @@
 |Data de início      |20/06/2019 |
 |Data de término     |25/06/2019 |
 |Duração             |5 dias     |
-|Pontos planejados   |    48     |
+|Pontos planejados   |    51     |
 
 ### Papéis
    
@@ -32,10 +33,11 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 
 | Iteração     |Caso de Uso	 |Pontos|Responsável            |Finalizada   |
 |:------------:|:---------------:|:----:|:---------------------:|:-----------:|
-|1ª Iteração|   Criar classe Locatario | 1 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |	
+|1ª Iteração|   Criar classe Locatario | 1 | Gonçalo|  <ul><li>- [x] sim</li></ul>  |	
 |1ª Iteração|   Criar classe Exemplar | 1 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar classe Emprestimo| 1 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar classe Configuracao | 1 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar Menu de funcionalidades | 3 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para cadastrar Locatario | 3 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para cadastrar exemplares | 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para cadastrar configurações | 3 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
