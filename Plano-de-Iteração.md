@@ -5,6 +5,7 @@
 |20/06/2019  |1.0.0  |Definição da 1ª iteração         | Gonçalo|
 |20/06/2019  |1.0.1  |Adicionados mais atividades      | Gonçalo|
 |20/06/2019  |1.0.2  |Adicionados mais atividades      | Gonçalo|
+|21/06/2019  |1.0.3  |Mudança de responsavel da atividade de calcular multa no caso de atraso para o Guilherme     | Gonçalo|
 
 
 ## 1ª Iteração
@@ -46,7 +47,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |1ª Iteração|   Criar metodo para cadastrar configurações | 3 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para empréstimo | 5 | João Marcos|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para devolucao| 5 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para calcular multa no caso de atraso| 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para calcular multa no caso de atraso| 3 | Guilherme|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para relatórios de locatarios | 3 | Gonçalo|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para relatorios de exemplares | 3 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para relatorios de emprestimos| 3 | João Marcos|  <ul><li>- [ ] sim</li></ul>  |
