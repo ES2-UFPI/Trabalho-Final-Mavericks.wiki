@@ -1,6 +1,6 @@
-# Tutorial JAVA - JDK 
+# Intalando JDK e JRE
 
-## Começando com JAVA no windows
+## JDK e JRE Windows
 
 ### JAVA Development Kit - JDK:
  
