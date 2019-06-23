@@ -1,4 +1,4 @@
-# Intalando JDK e JRE
+# Instalando JDK e JRE
 
 ## JDK e JRE Windows
 
