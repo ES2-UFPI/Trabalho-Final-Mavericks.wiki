@@ -39,4 +39,4 @@ Para confirmar que a instalação foi um sucesso digite "**java -version**" no p
 A resposta deve ser a da figura abaixo. 
 ![](http://www.matera.com/br/wp-content/uploads/2015/05/Figura5.png)
 
-Após essa etapa podemos começar a configurar o ambiente de desenvolvimento. Clique neste link para configurarmos o eclipse!
+Após essa etapa podemos começar a configurar o ambiente de desenvolvimento. Clique neste link para configurarmos o eclipse! [Configurar eclipse](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-Eclipse)
