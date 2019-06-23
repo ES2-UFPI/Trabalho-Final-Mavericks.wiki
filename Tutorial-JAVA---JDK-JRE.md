@@ -28,7 +28,7 @@ Informe %JAVA_HOME%\bin
 
 
 ![](http://www.matera.com/br/wp-content/uploads/2015/05/Figura3.png)
-### ** CLASSPATH**
+### **CLASSPATH**
 Informe %JAVA_HOME%\lib\tools.jar
 
 
