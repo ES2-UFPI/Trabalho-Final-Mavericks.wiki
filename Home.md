@@ -11,3 +11,10 @@ Está sendo utilizada a linguagem de programação Java para o desenvolvimento, 
 ## Resumo das Reuniões Diárias
 
 O resumo das reuniões diárias está presente em https://bit.ly/2Xyr7YP.
+
+## Equipe
+
+* [Gonçalo Amarante](https://github.com/goncaloneto13)
+* [Guilherme Ferreira](https://github.com/guilhermePy)
+* [João Marcos](https://github.com/joaomarcus13)
+* [Lucas Rodrigues](https://github.com/marmitoTH)
