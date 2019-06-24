@@ -6,8 +6,8 @@ O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de 
 
 Está sendo utilizada a linguagem de programação Java para o desenvolvimento, devido a experiência que todos os desenvolvedores possuem com a mesma, juntamente do software Eclipse IDE que facilita a escrita e organização do código fonte.
 
-* [Tutorial de Instalação do Eclipse IDE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-Eclipse-IDE)
 * [Tutorial de Instalação do JAVA JDK JRE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-JAVA-JDK-JRE)
+* [Tutorial de Instalação do Eclipse IDE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-Eclipse-IDE)
 
 ## Resumo das Reuniões Diárias
 
