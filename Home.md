@@ -1,7 +1,11 @@
 ## Objetivo
 
-Desenvolver um sistema para gerenciar os livros de uma biblioteca. Podendo cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios. 
+O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de uma biblioteca, utilizando as metodologias de engenharia de software. O sistema tem como principais funcionalidades cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios. 
 
 ## Tecnologias
 
-Utilizarems a linguagem Java para o desenvolvimento, pois todos os membros do grupo tem experiencia na linguagem e utilizando o software Eclipse IDE.
+Está sendo utilizada a linguagem de programação Java para o desenvolvimento, devido a experiência que todos os desenvolvedores possuem com a mesma, juntamente do software Eclipse IDE que facilita a escrita e organização do código fonte.
+
+## Resumo das Reuniões Diárias
+
+O resumo das reuniões diárias está presente em https://bit.ly/2Xyr7YP.
