@@ -2,7 +2,7 @@
 
 ## JDK e JRE Windows
 
-### JAVA Development Kit - JDK:
+## JAVA Development Kit - JDK:
  
 Faça o download da versão mais atual aqui: 
 > http://www.oracle.com/technetwork/java/javase/downloads/index.html
@@ -11,10 +11,11 @@ Após a conclusão do download execute o instalador e siga as instruções até 
 
 Junto ao JDK será instalado o JRE (JAVA Runtime Environment) que permite executar os programas em Java no seu sistema operacional. 
 
-### Configurando JAVA no Windows
+## Configurando JAVA no Windows
 
 Vá para o **painel de controle** > **Sistema e segurança** > **Sistema** > **Configurações avançadas do sistema** > **Váriaveis de ambiente**. Crie ou edite as váriaveis de sistema listadas a seguir: 
-### **JAVA_HOME**
+
+## **JAVA_HOME**
 Informe o diretório de instalação do JDK.
 Exemplo: 
 
