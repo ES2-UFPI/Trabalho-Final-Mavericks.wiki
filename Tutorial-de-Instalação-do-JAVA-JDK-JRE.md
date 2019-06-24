@@ -1,7 +1,3 @@
-# Instalando JDK e JRE
-
-## JDK e JRE Windows
-
 ## JAVA Development Kit - JDK:
  
 Faça o download da versão mais atual aqui: 
