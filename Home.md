@@ -4,6 +4,8 @@ Esta wiki contém a documentação da aplicação assim como os tutorial de como
 
 O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de uma biblioteca, utilizando as metodologias de engenharia de software. O sistema tem como principais funcionalidades cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios.
 
+O projeto Java é divido em dois pacotes dentro da pasta src, o "main" que contém as classes do programa e uma classe "Main.java", onde foram implementados os metodos, e "testes" onde ficam as classes de teste para cada método, sendo a classe "TesteGeral.java" responsável por executar todos sequencialmente.
+
 * [Tutorial de uso da aplicação](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-da-Aplica%C3%A7%C3%A3o)
 
 ## Documentação
