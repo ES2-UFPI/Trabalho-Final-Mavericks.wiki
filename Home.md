@@ -4,7 +4,7 @@ Esta wiki contém a documentação da aplicação assim como os tutorial de como
 
 O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de uma biblioteca, utilizando as metodologias de engenharia de software. O sistema tem como principais funcionalidades cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios.
 
-*[Tutorial de uso da aplicação](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-da-Aplica%C3%A7%C3%A3o)
+* [Tutorial de uso da aplicação](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-da-Aplica%C3%A7%C3%A3o)
 
 ## Documentação
 
