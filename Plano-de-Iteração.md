@@ -94,7 +94,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 * Não há atividades pendentes. 
 
 ## Dificuldades?
-* Tornar mais homogenea a forma em que progravamos, pois, isso causou alguns na utilização de funções que foram feitas por outros membros da equipe. 
+* Dificuldade de trabalhar em equipe.
 
 ## Ações
 * Buscar trabalhar melhor em equipe e manter uma comunicação mais forte antes e durante a implementação. 
