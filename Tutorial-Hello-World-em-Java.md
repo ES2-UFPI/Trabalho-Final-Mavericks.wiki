@@ -32,7 +32,7 @@ System.out.println("Hello World!");
 O argumento dentro do método é uma chamada de outro método, o `println`, pertencente a uma classe pré-define de Java chamada `System`. Dentro dos parênteses está seu parâmetro, que se trata do texto que será impresso no console após o programa executar. 
 
 Caso você tenha executado este código pelo Eclipse IDE, você deverá ver o seguinte resultado no console:
-![](https://i.imgur.com/unMn1wp.png)
+> ![](https://i.imgur.com/unMn1wp.png)
 
 ## Links Externos
 
