@@ -1,4 +1,4 @@
-Cada membro desenvolveu seus testes automatizados para cada atividade que continha um método a ser implementado, tendo uma classe de testes "Geral.java" que combinava todos os testes executando-os sequencialmente.
+Cada membro desenvolveu seus testes automatizados para cada atividade que continha um método a ser implementado, tendo uma classe de testes "TesteGeral.java" que combina todos os testes executando-os sequencialmente.
 
 ## Tabela de Análise 
 |Membros         |Atividaes Abertas  |Atividades concluidas |   Pull Request revisados  | Bubs Corrigidos| 
