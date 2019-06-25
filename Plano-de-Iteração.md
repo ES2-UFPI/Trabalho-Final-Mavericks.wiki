@@ -56,7 +56,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |1ª Iteração|   Criar metodo para pesquisar dados de exemplares| 3 | Lucas Rodrigues|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para alterar configuração| 5 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
-Testes
+### Testes
 
 | Iteração     |Caso de Uso	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
@@ -65,7 +65,7 @@ Testes
 |1ª Iteração|   A definir|  Guilhermes|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|  A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
-Retrospectiva
+### Retrospectiva
 O que foi feito?
 * Criação da classe Locatário
 * Criação da classe Exemplar
