@@ -1,9 +1,6 @@
-##  Desempenho da equipe
+Cada membro desenvolveu seus testes para cada atividade que continha um método a ser implementado, tendo uma classe de testes "Geral.java" que combinava todos os testes executando-os sequencialmente.
 
-O Gonçalo foi nomeado o líder e fez o planejamento da iteração,o resumo das reuniões diárias e dividiu o número de atividades para cada membro da equipe. o Gonçalo ficou com a parte de funcionalidades de Locatário, o João Marcos com os empréstimos, o Lucas Rodrigues com os exemplares e devolução e o Guilherme com a configuração. O Guilherme e o Lucas participaram do desenvolvimento dos tutoriais Java. Cada membro desenvolveu seus testes para cada atividade, tendo uma classe de testes Geral que combinava todos os testes.
-
-
-### Tabela de analise 
+## Tabela de Análise 
 |Membros         |Atividaes Abertas  |Atividades concluidas |   Pull Request revisados  | Bubs Corrigidos| 
 |:--------------:|:---------------:|:---------------------:|:------------------------:|:--------:|
 |Gonçalo         |25     |5      | 13|1|
@@ -11,3 +8,8 @@ O Gonçalo foi nomeado o líder e fez o planejamento da iteração,o resumo das 
 |Lucas Rodrigues |0      |8     | 5|1|
 |Guilherme       |0      |5     | 0|2|
 
+## Participação
+* Gonçalo: nomeado líder, responsável pelo planejamento da iteração e resumo das reuniões diárias, escreveu o tutorial de instalação do Eclipse IDE, desenvolveu funcionalidades relacionadas à Locatário.
+* Guilherme: escreveu o tutorial de instalação Java JDK JRE, desenvolveu funcionalidades relacionadas à Configuração.
+* João Marcos: desenvolveu funcionalidades relacionadas ao Empréstimo.
+* Lucas: escreveu o tutorial Hello World em Java, realizou correções na wiki e em sua estrutura, desenvolveu funcionalidades relacionadas ao Exemplar.
