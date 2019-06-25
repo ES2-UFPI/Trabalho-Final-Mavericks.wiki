@@ -8,6 +8,7 @@ Está sendo utilizada a linguagem de programação Java para o desenvolvimento, 
 
 * [Tutorial de Instalação do JAVA JDK JRE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-JAVA-JDK-JRE)
 * [Tutorial de Instalação do Eclipse IDE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-Eclipse-IDE)
+* [Tutorial Hello World em Java](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-Hello-World-em-Java)
 
 ## Resumo das Reuniões Diárias
 
