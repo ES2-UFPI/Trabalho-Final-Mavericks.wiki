@@ -1,6 +1,6 @@
 ##  Desempenho da equipe
 
-O Gonçalo foi nomeado o líder e fez o planejamento da iteração,o resumo das reuniões diárias e dividiu o número de atividades para cada membro da equipe. o Gonçalo ficou com a parte de funcionalidades de Locatário, o João Marcos com os empréstimos, o Lucas Rodrigues com os exemplares e devolução e o Guilherme com a configuração. O Guilherme e o Lucas participaram do desenvolvimento dos tutoriais Java.
+O Gonçalo foi nomeado o líder e fez o planejamento da iteração,o resumo das reuniões diárias e dividiu o número de atividades para cada membro da equipe. o Gonçalo ficou com a parte de funcionalidades de Locatário, o João Marcos com os empréstimos, o Lucas Rodrigues com os exemplares e devolução e o Guilherme com a configuração. O Guilherme e o Lucas participaram do desenvolvimento dos tutoriais Java. Cada membro desenvolveu seus testes para cada atividade, tendo uma classe de testes Geral que combinava todos os testes.
 
 
 ### Tabela de analise 
