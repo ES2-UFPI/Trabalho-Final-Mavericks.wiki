@@ -1,1 +1,1 @@
-O projeto Java é divido em dois pacotes: o main que fica as classes do programa e em testes que ficam os testes para cada medoto e um teste geral da aplicação. 
+O projeto Java é divido em dois pacotes dentro da pasta src: o main que fica as classes do programa e uma classe main onde foram implementados os metodos; e em testes que ficam os testes para cada medoto e um teste geral da aplicação. 
