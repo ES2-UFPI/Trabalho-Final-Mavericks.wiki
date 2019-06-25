@@ -56,7 +56,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |1ª Iteração|   Criar metodo para pesquisar dados de exemplares| 3 | Lucas Rodrigues|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para alterar configuração| 5 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
-### Testes
+## Testes
 
 | Iteração     |Caso de Uso	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
@@ -65,8 +65,10 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |1ª Iteração|   A definir|  Guilhermes|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|  A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
-### Retrospectiva
-O que foi feito?
+## Retrospectiva
+
+## O que foi feito?
+
 * Criação da classe Locatário
 * Criação da classe Exemplar
 * Criação da classe Livro
@@ -87,3 +89,14 @@ O que foi feito?
 * Criar metodo para pesquisar dados de locatarios
 * Criar metodo para pesquisar dados de exemplares
 * Criar metodo para alterar configuração
+
+## O que não foi feito?
+* Não há atividades pendentes. 
+
+## Dificuldades?
+* Tornar mais homogenea a forma em que progravamos, pois, isso causou alguns na utilização de funções que foram feitas por outros membros da equipe. 
+
+## Ações
+* Buscar trabalhar melhor em equipe e manter uma comunicação mais forte antes e durante a implementação. 
+
+
