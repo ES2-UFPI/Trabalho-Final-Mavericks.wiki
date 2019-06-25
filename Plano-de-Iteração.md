@@ -46,7 +46,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |1ª Iteração|   Criar metodo para cadastrar exemplares | 3 | Lucas Rodrigues|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para cadastrar configurações | 3 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para empréstimo | 5 | João Marcos|  <ul><li>- [x] sim</li></ul>  |
-|1ª Iteração|   Criar metodo para devolucao| 5 | Lucas Rodrigues|  <ul><li>- [ ] sim</li></ul>  |
+|1ª Iteração|   Criar metodo para devolucao| 5 | Lucas Rodrigues|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para calcular multa no caso de atraso| 3 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para relatórios de locatarios | 3 | Gonçalo|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Criar metodo para relatorios de exemplares | 3 | Lucas Rodrigues|  <ul><li>- [x] sim</li></ul>  |
