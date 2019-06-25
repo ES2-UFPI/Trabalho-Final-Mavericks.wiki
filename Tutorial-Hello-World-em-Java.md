@@ -3,7 +3,6 @@ Este tutorial tem como objetivo explicar o básico da linguagem de programação
 ## Pré-requisito
 * [Tutorial de Instalação do JAVA JDK JRE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-JAVA-JDK-JRE)
 * [Tutorial de Instalação do Eclipse IDE](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-de-Instala%C3%A7%C3%A3o-do-Eclipse-IDE)
-* [Tutorial Hello World em Java](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-Hello-World-em-Java)
 
 ## Classes em Java
 Cada classe de um arquivo Java é considerada um objeto, que pode conter atributos e métodos que ditam como se dará o funcionamento de uma aplicação. Para este tutorial será criado um arquivo/classe "Main.java".
