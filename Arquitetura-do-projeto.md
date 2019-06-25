@@ -1,0 +1,1 @@
+O projeto Java é divido em dois pacotes: o main que fica as classes do programa e em testes que ficam os testes para cada medoto e um teste geral da aplicação. 
