@@ -4,7 +4,7 @@ No menu principal haverá os seguintes itens:
 ### Cadastro
 No cadastro existe um submenu com os seguintes itens:
 
-* Cadastrar Locatário`\n`
+* Cadastrar Locatário.
 Nesse item o usuário pode cadastrar um locatário informando seus dados: nome, categoria (Aluno, Professor ou Técnico), e uma senha. Logo apos o sistema gera automaticamente um numero de matricula único para aquele locatário.
 
 * Cadastrar Exemplar
