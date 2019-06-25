@@ -1,5 +1,3 @@
-# Instalação do Eclipse no Windows
-
 ## Download
 ### Faça o download da versão mais atual aqui: 
 http://eclipse.org/downloads/
