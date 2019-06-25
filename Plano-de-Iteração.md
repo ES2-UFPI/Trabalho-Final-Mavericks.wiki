@@ -58,12 +58,12 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 
 ## Testes
 
-| Iteração     |Caso de Uso	 |Responsável            |Testes   |
+| Iteração     |Atividade	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
-|1ª Iteração|   A definir|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
-|1ª Iteração|   A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
-|1ª Iteração|   A definir|  Guilhermes|  <ul><li>- [x] sim</li></ul>  |
-|1ª Iteração|  A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|   Classe Configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
+|1ª Iteração|   Método cadastro de Configuração| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|   Método alterar configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|  Método calcula multa| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
 ## Retrospectiva
 
