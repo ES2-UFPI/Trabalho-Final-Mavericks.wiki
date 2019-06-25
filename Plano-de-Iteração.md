@@ -60,30 +60,30 @@ Testes
 
 | Iteração     |Caso de Uso	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
-|1ª Iteração|   Classe Configuração | 1 | Guilherme|  <ul><li>- [x] sim</li></ul>  |	
-|1ª Iteração|   Alterar Configuração | 1 |Guilherme|  <ul><li>- [x] sim</li></ul>  |
-|1ª Iteração|   Criar classe Livro| 1 | Guilhermes|  <ul><li>- [x] sim</li></ul>  |
-|1ª Iteração|   Criar classe Artigo| 1 | Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|   A definir|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
+|1ª Iteração|   A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|   A definir|  Guilhermes|  <ul><li>- [x] sim</li></ul>  |
+|1ª Iteração|  A definir| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 
 Retrospectiva
 O que foi feito?
-Criação da classe Locatário
-Criação da classe Exemplar
-Criação da classe Livro
-Criação da classe Artigo
-Criação da classe Emprestimo
-Criação da classe Configuração
-Criação de menu de funcionalidades
-Criar metodo para cadastrar Locatarios 
-Criar metodo para cadastrar Exemplares
-Criar metodo para cadastrar Configurações
-Criar metodo para efetuar emprestimo
-Criar metodo para efetuar devolução
-Criar metodo para calcular multas de emprestimos 
-Criar metodo para gerar relatórios de locatarios
-Criar metodo para gerar relatórios de exemplares
-Criar metodo para gerar relatórios de emprestimos
-Criar metodo para gerar relatórios de emprestimos atrasados
-Criar metodo para pesquisar dados de locatarios
-Criar metodo para pesquisar dados de exemplares
-Criar metodo para alterar configuração
+* Criação da classe Locatário
+* Criação da classe Exemplar
+* Criação da classe Livro
+* Criação da classe Artigo
+* Criação da classe Emprestimo
+* Criação da classe Configuração
+* Criação de menu de funcionalidades
+* Criar metodo para cadastrar Locatarios 
+* Criar metodo para cadastrar Exemplares
+* Criar metodo para cadastrar Configurações
+* Criar metodo para efetuar emprestimo
+* Criar metodo para efetuar devolução
+* Criar metodo para calcular multas de emprestimos 
+* Criar metodo para gerar relatórios de locatarios
+* Criar metodo para gerar relatórios de exemplares
+* Criar metodo para gerar relatórios de emprestimos
+* Criar metodo para gerar relatórios de emprestimos atrasados
+* Criar metodo para pesquisar dados de locatarios
+* Criar metodo para pesquisar dados de exemplares
+* Criar metodo para alterar configuração
