@@ -1,4 +1,4 @@
-Esta wiki contém informações sobre a aplicação assim como os tutorial de como utilizar as tecnologia escolhidas além do tutorial de utilização da própria aplicação.
+Esta wiki contém a documentação da aplicação assim como os tutorial de como utilizar as tecnologia escolhidas além do tutorial de utilização da própria aplicação.
 
 ## Objetivo
 
