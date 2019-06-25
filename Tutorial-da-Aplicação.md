@@ -4,14 +4,16 @@ No menu principal haverá os seguintes itens:
 ### Cadastro
 No cadastro existe um submenu com os seguintes itens:
 
-* Cadastrar Locatário: 
+* Cadastrar Locatário 
                                                                                                        
 Nesse item o usuário pode cadastrar um locatário informando seus dados: nome, categoria (Aluno, Professor ou Técnico), e uma senha. Logo apos o sistema gera automaticamente um numero de matricula único para aquele locatário.
 
 * Cadastrar Exemplar
+
 Nesse item o usuário pode cadastrar um exemplar, sendo ele um livro ou um artigo, haverá um submenu para escolher o tipo de exemplar, para o livro são pedidos os seguintes dados: titulo, autor, volume, numero de paginas e a quantidade desse exemplar. Para artigo são pedidos os seguintes dados: titulo, autor, revista e a quantidade. Logo apos o sistema gera um código de identificação único do exemplar.
 
 * Cadastrar Configuração
+
 No cadastro de configuração deverá ser informado o valor da multa a ser aplicada diariamente no caso de atraso na devolução de um exemplar, seguido do prazo para a devolução de acordo com as categorias (aluno, professor e técnico).
 
 ### Empréstimo
@@ -23,12 +25,16 @@ para devolver um exemplar é pedido a matricula do locatário e o código do exe
 ### Relatórios
 haverá um menu com os tipo de relatório que o usuário deseja ver que são:
 * Relatório de locatário
+
 É mostrada uma lista com todas as informações dos locatários que foram cadastrados.
 * Relatório de exemplares
+
 É mostrada uma lista com todas as informações de todos os exemplares que foram cadastrados.
 * Relatório de empréstimos
+
 A visualização dos empréstimos pode ser geral, mostrando todos os empréstimos, ou mostrando apenas empréstimo de um locatário especifico haverá um submenu para essa escolha, caso escolha mostrar empréstimos por locatário é pedido o numero da matricula.
 * Relatório de empréstimos em atraso
+
 Da mesma forma do item anterior mas exibindo apenas os empréstimos que estão com atraso.
 
 ### Pesquisar
