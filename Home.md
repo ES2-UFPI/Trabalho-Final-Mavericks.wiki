@@ -1,3 +1,5 @@
+Está wiki contém informações sobre a aplicação assim como os tutorial de como utilizar as tecnologia escolhidas além do tutorial de utilização da própria aplicação.
+
 ## Objetivo
 
 O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de uma biblioteca, utilizando as metodologias de engenharia de software. O sistema tem como principais funcionalidades cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios.
