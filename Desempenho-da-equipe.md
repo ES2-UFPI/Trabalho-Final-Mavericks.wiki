@@ -10,6 +10,6 @@ Cada membro desenvolveu seus testes automatizados para cada atividade que contin
 
 ## Participação
 * Gonçalo: nomeado líder, responsável pelo planejamento da iteração e resumo das reuniões diárias, escreveu o tutorial de instalação do Eclipse IDE, desenvolveu funcionalidades relacionadas à Locatário.
-* Guilherme: escreveu o tutorial de instalação Java JDK JRE, desenvolveu funcionalidades relacionadas à Configuração.
+* Guilherme: escreveu o tutorial de instalação Java JDK JRE e Eclipse, desenvolveu funcionalidades relacionadas à Configuração.
 * João Marcos: desenvolveu funcionalidades relacionadas ao Empréstimo.
 * Lucas: escreveu o tutorial Hello World em Java, realizou correções na wiki e em sua estrutura, desenvolveu funcionalidades relacionadas ao Exemplar.
