@@ -1,6 +1,6 @@
 ## Download
-### Faça o download da versão mais atual aqui: 
-http://eclipse.org/downloads/
+Faça o download da versão mais atual aqui: 
+> http://eclipse.org/downloads/
 
 ### Instalando o eclipse
 
