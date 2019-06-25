@@ -4,9 +4,10 @@ Esta wiki contém a documentação da aplicação assim como os tutorial de como
 
 O objetivo deste trabalho é desenvolver um sistema para gerenciar os livros de uma biblioteca, utilizando as metodologias de engenharia de software. O sistema tem como principais funcionalidades cadastrar exemplares e locatários, efetuar empréstimos e devoluções, pesquisar dados cadastrados e gerar relatórios.
 
-## Resumo das Reuniões Diárias
+## Documentação
 
-O resumo das reuniões diárias está presente em https://bit.ly/2Xyr7YP.
+* [Plano de Iteração](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Plano-de-Itera%C3%A7%C3%A3o)
+* [Resumo das Reuniões Diárias](https://docs.google.com/spreadsheets/d/1JT2o5ERK8jjQ4v9fXQo2-ZTpvKTIK9w8xzr5wr1w9-U/edit#gid=0)
 
 ## Tecnologias
 
