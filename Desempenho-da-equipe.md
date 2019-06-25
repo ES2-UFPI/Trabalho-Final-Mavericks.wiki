@@ -4,9 +4,9 @@ O Gonçalo foi nomeado o líder e fez o planejamento da iteração,o resumo das 
 
 
 ### Tabela de analise 
-|Membros         |Atividaes Abertas  |Atividades concluidas |   Pull request revisados  | Bubs Corrigidos| 
+|Membros         |Atividaes Abertas  |Atividades concluidas |   Pull Request revisados  | Bubs Corrigidos| 
 |:--------------:|:---------------:|:---------------------:|:------------------------:|:--------:|
-|Gonçalo         |29     |5      | 13|1|
+|Gonçalo         |25     |5      | 13|1|
 |João Marcos     |0      |6     | 5|1|
 |Lucas Rodrigues |0      |8     | 5|1|
 |Guilherme       |0      |5     | 0|2|
