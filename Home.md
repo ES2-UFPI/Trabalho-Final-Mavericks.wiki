@@ -8,6 +8,14 @@ O projeto Java é divido em dois pacotes dentro da pasta src, o "main" que cont�
 
 * [Tutorial de uso da aplicação](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-da-Aplica%C3%A7%C3%A3o)
 
+## Download da Build
+
+A build/executável do projeto pode ser baixada através da wiki, "trabalhofinal.jar". É necessária a versão mais recente do Java instalado no computador e executar no Windows 10.
+
+> https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/releases
+
+* [Como executar a aplicação](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Tutorial-da-Aplica%C3%A7%C3%A3o#executando-a-aplica%C3%A7%C3%A3o)
+
 ## Documentação
 
 * [Plano de Iteração](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/wiki/Plano-de-Itera%C3%A7%C3%A3o)
