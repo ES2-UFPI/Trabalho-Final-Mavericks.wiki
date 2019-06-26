@@ -58,7 +58,7 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 
 ## Testes
 
-| Issues     |Atividade	 |Responsável            |Testes   |
+| Issue     |Atividade	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
 |1ª Iteração|   Classe Configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
 |1ª Iteração|   Método cadastro de Configuração| Guilherme|  <ul><li>- [x] sim</li></ul>  |
