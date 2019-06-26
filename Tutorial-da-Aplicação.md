@@ -43,3 +43,5 @@ Pode ser pesquisado as informações de locatários e de exemplar, quando seleci
 ### Alterar Configurações
 O usuário pode alterar informações da configuração que foi cadastrada sera exibido um submenu mostrados qual dos itens da configuração deseja ser alterada.
 
+# Executando a aplicação
+para abrir o arquivo .jar deve ser utilizado o cmd do windows, na pasta onde se localiza o arquivo executar o seguinte comando: `java -jar arquivo.jar`
