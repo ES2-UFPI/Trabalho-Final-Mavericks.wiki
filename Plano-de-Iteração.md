@@ -58,12 +58,16 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 
 ## Testes
 
-| Iteração     |Atividade	 |Responsável            |Testes   |
+| Issues     |Atividade	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
 |1ª Iteração|   Classe Configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
 |1ª Iteração|   Método cadastro de Configuração| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|   Método alterar configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |1ª Iteração|  Método calcula multa| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|[#7](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/7)| Método cadastrar exemplares | Lucas | <ul><li>- [x] sim</li></ul>  |
+|[#10](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/10)| Método devolução de exemplar | Lucas | <ul><li>- [x] sim</li></ul>  |
+|[#13](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/13)| Método relatório de exemplares | Lucas | <ul><li>- [x] sim</li></ul>  |
+|[#17](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/17)| Método pesquisar dados de exemplar | Lucas | <ul><li>- [x] sim</li></ul>  |
 
 ## Retrospectiva
 
