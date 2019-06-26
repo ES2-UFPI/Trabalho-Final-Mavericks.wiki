@@ -71,6 +71,9 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 |[#9](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/9)| Método realizar emprestimo | Joao Marcos | <ul><li>- [x] sim</li></ul>  |
 |[#14](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/14)| Método relatorio de emprestimo | Joao Marcos | <ul><li>- [x] sim</li></ul>  |
 |[#9](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/9)| Método calcular data | Joao Marcos | <ul><li>- [x] sim</li></ul>  |
+|[#6](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/6)| Método cadastro de locatário | Gonçalo | <ul><li>- [x] sim</li></ul>  |
+|[#12](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/12)| Método relatório de locatário | Gonçalo | <ul><li>- [x] sim</li></ul>  |
+|[#16](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/16)| Método pesquisar dados de locatário | Gonçalo | <ul><li>- [x] sim</li></ul>  |
 
 ## Retrospectiva
 
