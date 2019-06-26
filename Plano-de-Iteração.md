@@ -60,10 +60,10 @@ Todos os participantes do projeto iram desenvolver e dois iram avaliar e revisar
 
 | Issue     |Atividade	 |Responsável            |Testes   |
 |:------------:|:---------------:|:---------------------:|:-----------:|
-|[#4]|   Classe Configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
-|[#8]|   Método cadastro de Configuração| Guilherme|  <ul><li>- [x] sim</li></ul>  |
-|[#18]|   Método alterar configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |
-|[#11]|  Método calcula multa| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|[#4](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/4)|   Classe Configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |	
+|[#8](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/8)|   Método cadastro de Configuração| Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|[#18](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/18)|   Método alterar configuração|  Guilherme|  <ul><li>- [x] sim</li></ul>  |
+|[#11](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/11)|  Método calcula multa| Guilherme|  <ul><li>- [x] sim</li></ul>  |
 |[#7](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/7)| Método cadastrar exemplares | Lucas | <ul><li>- [x] sim</li></ul>  |
 |[#10](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/10)| Método devolução de exemplar | Lucas | <ul><li>- [x] sim</li></ul>  |
 |[#13](https://github.com/ES2-UFPI/Trabalho-Final-Mavericks/issues/13)| Método relatório de exemplares | Lucas | <ul><li>- [x] sim</li></ul>  |
