@@ -6,6 +6,7 @@
 |20/06/2019  |1.0.1  |Adicionados mais atividades      | Gonçalo|
 |20/06/2019  |1.0.2  |Adicionados mais atividades      | Gonçalo|
 |21/06/2019  |1.0.3  |Mudança de responsavel da atividade de calcular multa no caso de atraso para o Guilherme     | Gonçalo|
+|25/06/2019  |1.0.4  |Documentação dos testes e marcar conclusão das atividades| Lucas |
 
 
 ## 1ª Iteração
